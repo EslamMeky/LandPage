@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eslam Mekky | Backend Architect</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/core.css" />
+    <!-- <link rel="shortcut icon" type="image/x-icon" href="img/me.png" /> -->
+    <link rel="shortcut icon" type="image/x-icon" href="img/me2.png" />
+  </head>
+  <body>
+    <div class="grid-overlay"></div>
+    <div class="glow" style="top: 10%; left: 10%"></div>
+    <div
+      class="glow"
+      style="
+        bottom: 10%;
+        right: 10%;
+        background: radial-gradient(
+          circle,
+          rgba(79, 70, 229, 0.1) 0%,
+          transparent 70%
+        );
+      "
+    ></div>
+
+    <nav>
+      <div class="logo">ESLAM<span>MEKKY</span>.php</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Hero</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#Skills">Skills</a></li>
+        <li><a href="#Experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-trigger" id="menuTrigger" onclick="toggleMenu()">
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-image-container">
+          <div class="image-border-glow"></div>
+          <!-- <img src="img/me.png" alt="Eslam Mekky" class="hero-img" /> -->
+          <img src="img/me2.png" alt="Eslam Mekky" class="hero-img" />
+        </div>
+        <div class="hero-content">
+          <span class="terminal-text">> self.initialize_profile()</span>
+          <!-- <h1>Crafting Scalable<br />Backend Ecosystems.</h1> -->
+          <h1>Architecting Robust Backend Systems Scalable APIs.</h1>
+          <!-- <p>
+            Mid-level Backend Engineer specializing in high-performance
+            **Laravel** architectures. I build the invisible engines that power
+            world-class digital experiences, with a focus on microservices, API
+            security, and database optimization.
+          </p> -->
+          <p>
+            I am a Mid-level Backend Engineer specializing in high-performance
+            Laravel architectures. I build the invisible engines that power
+            world-class digital experiences—from complex ERP solutions to secure
+            E-commerce platforms—with a proven ability to optimize performance
+            by 40% and ensure bulletproof API security.
+          </p>
+          <div class="btn-stack">
+            <a
+              href="https://github.com/EslamMeky?tab=repositories"
+              class="btn btn-primary"
+              >View Repositories</a
+            >
+            <a href="mailto:eslammeky111@gmail.com" class="btn btn-outline"
+              >Connect via SSH</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card">
+          <h3>02+</h3>
+          <p>Years of Logic</p>
+        </div>
+        <div class="stat-card">
+          <h3>20+</h3>
+          <p>APIs Architected</p>
+        </div>
+        <div class="stat-card">
+          <h3>40%</h3>
+          <p>Performance Optimization</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>95%</h3>
+          <p>Client Satisfaction Rate</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>05+</h3>
+          <p>Production-Ready Systems</p>
+        </div>
+      </section>
+
+      <section class="section-title" id="about">
+        <h2>
+          <span style="color: var(--primary)">01.</span> About Me
+          <div class="line"></div>
+        </h2>
+      </section>
+
+      <!-- <section class="about-container" id="About">
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I am a software engineer specializing in architecting robust
+              backend systems that don’t just function—they excel under
+              pressure. My passion lies in translating complex business logic
+              into clean, scalable, and secure code.
+            </p>
+            <p>
+              Since the start of my engineering journey, I’ve prioritized
+              <span class="highlight">stability and performance</span>. I
+              believe the backend is the backbone of any successful digital
+              experience; that’s why I obsess over every millisecond of API
+              latency and every database query optimization.
+            </p>
+
+            <div class="core-principles">
+              <div class="principle">
+                <i class="fas fa-microchip"></i>
+                <span>Scalability First</span>
+              </div>
+              <div class="principle">
+                <i class="fas fa-user-shield"></i>
+                <span>Security by Design</span>
+              </div>
+              <div class="principle">
+                <i class="fas fa-gauge-high"></i>
+                <span>High Performance</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual">
+            <div class="terminal-box">
+              <div class="terminal-header">
+                <div class="dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">bash — 80x24</div>
+              </div>
+              <div class="terminal-body">
+                <p><span class="t-purple">const</span> developer = {</p>
+                <p>
+                  &nbsp;&nbsp;name: <span class="t-orange">'Eslam Mekky'</span>,
+                </p>
+                <p>
+                  &nbsp;&nbsp;role:
+                  <span class="t-orange">'Backend Architect'</span>,
+                </p>
+                <p>
+                  &nbsp;&nbsp;traits: [<span class="t-orange"
+                    >'Problem_Solver'</span
+                  >, <span class="t-orange">'Coffee_Driven'</span>],
+                </p>
+                <p>
+                  &nbsp;&nbsp;status:
+                  <span class="t-orange">'Ready_To_Scale'</span>
+                </p>
+                <p>};</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="about-container" id="About">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>About the Architect</h2>
+            <p>
+              I am a software engineer specializing in architecting robust
+              backend systems that don’t just function—they excel under
+              pressure. From complex <strong>multi-branch ERPs</strong> to
+              secure <strong>E-commerce engines</strong>, my passion lies in
+              translating intricate business logic into clean, scalable code.
+            </p>
+            <p>
+              Since the start of my engineering journey, I’ve prioritized
+              <span class="highlight">stability and performance</span>. I
+              believe the backend is the backbone of any successful digital
+              experience; that’s why I obsess over every millisecond of API
+              latency and every <strong>database query optimization</strong>.
+            </p>
+
+            <div class="core-principles">
+              <div class="principle">
+                <i class="fas fa-microchip"></i>
+                <span>Scalability First</span>
+              </div>
+              <div class="principle">
+                <i class="fas fa-user-shield"></i>
+                <span>Security by Design</span>
+              </div>
+              <div class="principle">
+                <i class="fas fa-database"></i>
+                <span>Query Optimization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual">
+            <div class="terminal-box">
+              <div class="terminal-header">
+                <div class="dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <div class="terminal-title">bash — php-artisan</div>
+              </div>
+              <div class="terminal-body">
+                <p>
+                  <span class="t-purple">class</span>
+                  <span class="t-orange">EslamMekky</span> {
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="t-purple">public</span>
+                  <span class="t-blue">$role</span> =
+                  <span class="t-orange">'Backend_Architect'</span>;
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="t-purple">public</span>
+                  <span class="t-blue">$stack</span> = [<span class="t-orange"
+                    >'Laravel'</span
+                  >, <span class="t-orange">'MySQL'</span>,
+                   <!-- <span class="t-orange">'Redis'</span> -->
+                  ];
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="t-purple">public</span>
+                  <span class="t-blue">$traits</span> = [<span class="t-orange"
+                    >'Problem_Solver'</span
+                  >, <span class="t-orange">'Performance_Driven'</span>];
+                </p>
+                <p>
+                  &nbsp;&nbsp;<span class="t-purple">public function</span>
+                  <span class="t-blue">getStatus</span>() {
+                </p>
+                <p>
+                  &nbsp;&nbsp;&nbsp;&nbsp;<span class="t-purple">return</span>
+                  <span class="t-orange">'Ready_To_Scale'</span>;
+                </p>
+                <p>&nbsp;&nbsp;}</p>
+                <p>}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-title" id="projects">
+        <h2>
+          <span style="color: var(--primary)">02.</span> Projects
+          <div class="line"></div>
+        </h2>
+      </section>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-content">
+            <span class="project-tag">// ERP & Business Automation</span>
+            <h4>SYS_Playstation Cafe ERP</h4>
+            <p>
+              A comprehensive multi-branch system featuring a real-time session
+              management engine, automated HR/Payroll modules, and dynamic
+              financial reporting.
+            </p>
+            <div class="meta-info">
+              <span><i class="fas fa-users-cog"></i> RBAC & JWT</span>
+              <span
+                ><i class="fas fa-file-invoice-dollar"></i> Automated Invoicing
+              </span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/EslamMeky/SYS-Playstation-Cafe"
+                target="_blank"
+                class="project-link"
+                >View Source <i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-content">
+            <span class="project-tag">// Fintech & API-Driven</span>
+            <h4>M&R E-commerce Engine</h4>
+            <p>
+              A full-featured API-based backend integrated with Paymob for
+              secure payments, featuring real-time order tracking and secure JWT
+              authentication.
+            </p>
+            <div class="meta-info">
+              <span><i class="fas fa-credit-card"></i> Paymob Integration</span>
+              <span><i class="fas fa-shield-alt"></i> JWT Secured </span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://mr-elite.com"
+                target="_blank"
+                class="project-link"
+                >Live Demo <i class="fas fa-external-link-alt"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-content">
+            <span class="project-tag">// Travel Tech & Booking</span>
+            <h4>Matroshka Moscow Platform</h4>
+            <p>
+              A high-traffic travel booking platform designed for seamless user
+              experiences, featuring complex reservation logic and multi-service
+              integration.
+            </p>
+            <div class="meta-info">
+              <span><i class="fas fa-plane"></i> Booking Engine</span>
+              <span><i class="fas fa-server"></i> Nginx Optimized</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://matroshka-travel.com"
+                target="_blank"
+                class="project-link"
+                >Live Demo <i class="fas fa-external-link-alt"></i
+              ></a>
+              <a
+                href="https://github.com/NOSOQ560/Matroshka-Travel-main"
+                target="_blank"
+                class="project-link"
+                >GitHub <i class="fab fa-github"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-content">
+            <span class="project-tag">// Service Management System</span>
+            <h4>Gharam Center Platform</h4>
+            <p>
+              A comprehensive management system tailored for studio and makeup
+              services, streamlining appointment scheduling and service
+              tracking.
+            </p>
+            <div class="meta-info">
+              <span
+                ><i class="fas fa-calendar-check"></i> Appointment Engine</span
+              >
+              <span
+                ><i class="fas fa-concierge-bell"></i> Service Tracking</span
+              >
+            </div>
+            <div class="project-links">
+              <a
+                href="https://gharamsoltan.com"
+                target="_blank"
+                class="project-link"
+                >Live Demo <i class="fas fa-external-link-alt"></i
+              ></a>
+              <a
+                href="https://github.com/EslamMeky/GramCenter"
+                target="_blank"
+                class="project-link"
+                >GitHub <i class="fab fa-github"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <section class="section-title" id="Skills">
+        <h2>
+          <span style="color: var(--primary)">01.</span> Skills & Technologies
+          <div class="line"></div>
+        </h2>
+      </section>
+
+    
+      <div class="tech-container">
+        <div class="tech-box">
+          <i class="fab fa-laravel"></i><span>Laravel 11</span>
+        </div>
+        <div class="tech-box">
+          <i class="fab fa-php"></i><span>PHP 8.3</span>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-database"></i><span>PostgreSQL</span>
+        </div>
+        <div class="tech-box">
+          <i class="fab fa-docker"></i><span>Docker</span>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-bolt"></i><span>Redis / Caching</span>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-shield-halved"></i><span>JWT / OAuth</span>
+        </div>
+        <div class="tech-box">
+          <i class="fas fa-vial"></i><span>Unit Testing</span>
+        </div>
+        <div class="tech-box">
+          <i class="fab fa-aws"></i><span>AWS / EC2</span>
+        </div>
+      </div> -->
+
+      <section class="section-title" id="Skills">
+        <h2>
+          <span style="color: var(--primary)">03.</span> Skills & Technologies
+          <div class="line"></div>
+        </h2>
+      </section>
+      <div class="tech-container">
+        <div class="tech-box">
+          <i class="fab fa-laravel"></i><span>Laravel</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fab fa-php"></i><span>PHP (OOP)</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fas fa-database"></i><span>MySQL / Optimization</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fas fa-bolt-lightning"></i><span>Livewire</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fa-solid fa-chart-column"></i><span>Filament</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fas fa-user-shield"></i><span>JWT / API Security</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fas fa-wallet"></i><span>Payment (Paymob)</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fab fa-github"></i><span>Git / GitHub</span>
+        </div>
+
+        <div class="tech-box">
+          <i class="fas fa-rocket"></i><span>Postman / Testing</span>
+        </div>
+      </div>
+
+      <section class="section-title" id="experience">
+        <h2>
+          <span style="color: var(--primary)">04.</span> Experience History
+          <div class="line"></div>
+        </h2>
+      </section>
+
+      <section class="experience-container" id="Experience">
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Feb 2024 — Present</div>
+            <div class="timeline-content">
+              <h4>
+                Founder & Lead Backend Engineer
+                <span class="at">@ Coding Corner</span>
+              </h4>
+              <p>
+                Founded and managed a software solutions agency, delivering
+                high-end custom Laravel systems. Successfully maintained a 95%
+                client satisfaction rate by focusing on scalable architectures
+                and robust business logic.
+              </p>
+              <ul class="exp-tags">
+                <li>#Business_Logic</li>
+                <li>#ERP_Systems</li>
+                <li>#Client_Management</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">March 2024 — Feb 2025</div>
+            <div class="timeline-content">
+              <h4>
+                Backend Laravel Developer <span class="at">@ Nosoq Agency</span>
+              </h4>
+              <p>
+                Collaborated with cross-functional teams to deliver scalable web
+                solutions. Optimized backend performance, reducing server
+                response time by 40%, and integrated secure payment gateways and
+                third-party APIs for diverse clients.
+              </p>
+              <ul class="exp-tags">
+                <li>#Performance_Optimization</li>
+                <li>#API_Integration</li>
+                <li>#Payment_Gateways</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-title" id="contact">
+        <h2>
+          <span style="color: var(--primary)">05.</span> Establish Connection
+          <div class="line"></div>
+        </h2>
+      </section>
+
+      <section class="contact-container">
+        <div class="contact-wrapper">
+          <div class="contact-info-box">
+            <div class="contact-header">
+              <h3>Let's build something scalable.</h3>
+              <p>
+                Currently open to new opportunities and architectural
+                consulting. Feel free to reach out via the form or my social
+                channels.
+              </p>
+            </div>
+
+            <div class="contact-methods">
+              <div class="method-item">
+                <i class="fas fa-envelope-open-text"></i>
+                <div>
+                  <span>Email</span>
+                  <!-- <p>الايمميل بتاعك@eslammekky.com</p> -->
+                  <p>eslammeky111@gmail.com</p>
+                </div>
+              </div>
+              <div class="method-item">
+                <i class="fas fa-terminal"></i>
+                <div>
+                  <span>SSH / Social</span>
+                  <div class="social-links-mini">
+                    <a href="https://github.com/EslamMeky?tab=repositories"
+                      ><i class="fab fa-github"></i
+                    ></a>
+                    <a href="https://www.linkedin.com/in/eslam-mekky-246817219/"
+                      ><i class="fab fa-linkedin-in"></i
+                    ></a>
+                    <a href="https://www.facebook.com/eslam.meky.5623"
+                      ><i class="fab fa-facebook-f"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="server-status-box">
+              <div class="status-dot pulse-green"></div>
+              <span>System Status: Ready to accept new packets</span>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="whatsappForm" class="main-form">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input
+                  type="text"
+                  id="userName"
+                  placeholder="e.g. John Doe"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input
+                  type="email"
+                  id="userEmail"
+                  placeholder="john@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label>Subject</label>
+                <input
+                  type="text"
+                  id="userSubject"
+                  placeholder="System Architecture / Job Opportunity"
+                />
+              </div>
+              <div class="form-group">
+                <label>Payload (Message)</label>
+                <textarea
+                  id="userMessage"
+                  rows="4"
+                  placeholder="Describe your project requirements..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary submit-btn">
+                <span>Execute Send</span>
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="global-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">ESLAM<span>MEKKY</span>.php</div>
+            <p class="footer-bio">
+              Architecting high-performance backend systems with a focus on
+              scalability, security, and clean logic. Building the invisible
+              engines of the web.
+            </p>
+            <div class="footer-socials">
+              <a
+                href="https://github.com/EslamMeky?tab=repositories"
+                title="GitHub"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/eslam-mekky-246817219/"
+                title="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a
+                href="https://www.facebook.com/eslam.meky.5623"
+                title="facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>System Navigation</h4>
+            <ul>
+              <li><a href="#hero">01.Home</a></li>
+              <li><a href="#About">02.About</a></li>
+              <li><a href="#projects">03.Projects</a></li>
+              <li><a href="#Skills">04.Skills</a></li>
+              <li><a href="#Experience">05.Experience</a></li>
+              <li><a href="#contact">06.Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-status">
+            <h4>Environment Status</h4>
+            <div class="status-indicator">
+              <div class="status-line">
+                <span class="label">Production:</span>
+                <span class="value green">Operational</span>
+              </div>
+              <div class="status-line">
+                <span class="label">Main Stack:</span>
+                <span class="value">Laravel / PHP</span>
+              </div>
+              <div class="status-line">
+                <span class="label">Location:</span>
+                <span class="value">Kafr El Sheikh, Egypt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="copyright">
+            &copy; 2026 Eslam Mekky. No &copy; reserved - Feel free to fork.
+          </div>
+          <div class="built-with">
+            Built with AE &
+            <i class="fab fa-php"></i>
+          </div>
+        </div>
+      </footer>
+
+      <div id="toast" class="toast">
+        <i class="fas fa-satellite-dish" style="color: var(--primary)"></i>
+        <span id="toast-msg">Establishing Connection...</span>
+      </div>
+
+      <div
+        class="drawer-overlay"
+        id="drawerOverlay"
+        onclick="toggleMenu()"
+      ></div>
+      <div class="cyber-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+          <div class="terminal-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="close-drawer" onclick="toggleMenu()">
+            <i class="fas fa-times"></i>
+          </div>
+        </div>
+
+        <div class="drawer-body">
+          <div class="drawer-prefix">System Menu</div>
+          <ul class="drawer-links">
+            <li>
+              <a href="#about" onclick="toggleMenu()"
+                ><span class="num">01.</span> About_Me()</a
+              >
+            </li>
+            <li>
+              <a href="#tech" onclick="toggleMenu()"
+                ><span class="num">02.</span> حط السكاشن
+              </a>
+            </li>
+            <li>
+              <a href="#experience" onclick="toggleMenu()"
+                ><span class="num">03.</span>حط السكاشن
+              </a>
+            </li>
+            <li>
+              <a href="#projects" onclick="toggleMenu()"
+                ><span class="num">04.</span> حط السكاشن
+              </a>
+            </li>
+            <li>
+              <a href="#contact" onclick="toggleMenu()"
+                ><span class="num">05.</span>حط السكاشن
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="drawer-footer">
+          <div class="status-code">
+            <span class="label">HTTP Status:</span>
+            <span class="value">200 OK</span>
+          </div>
+          <div class="social-icons-drawer">
+            <a href="https://github.com/EslamMeky?tab=repositories"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://www.linkedin.com/in/eslam-mekky-246817219/"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="js/core.js"></script>
+  </body>
+</html>
